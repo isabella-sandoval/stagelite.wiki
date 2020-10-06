@@ -1,6 +1,7 @@
 Stagelite is a ticketing platform for events that allows it's users to create and buy tickets to these live experiences. 
-*Logged in user is be able to list and sell tickets for their events. 
-*The user is able to search through all of the listed events by category and purchase ticket(s) to any of their choosing.
+* Logged in user is be able to list and sell tickets for their events. 
+* The user is able to search through all of the listed events by category and purchase ticket(s) to any of their choosing.
+
 
 
 * User Auth
