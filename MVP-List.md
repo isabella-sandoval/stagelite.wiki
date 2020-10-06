@@ -4,21 +4,21 @@ Stagelite is a ticketing platform for events that allows it's users to create an
 
 
 
-1. * Heroku(1 day)
-2. * User Auth(2 days)
+1. Heroku(1 day)
+2. User Auth(2 days)
 * user can create, update and delete account
 * demo login to test out site
 
-3. * Production README(1 day)
-4. * Events(2 days)
+3. Production README(1 day)
+4. Events(2 days)
 * user can create, update and delete events
 
-5. * Registration / Tickets(2 days)
+5. Registration / Tickets(2 days)
 *user can buy tickets and register for events
-6. * Genres(2 days)
+6. Genres(2 days)
 * user can search events by genre
-7. * Bookmark events(1 day)
+7. Bookmark events(1 day)
 *user can bookmark events 
 
-8. * Bonus: Google Maps integration(2 days)
-9. * Bonus: Search(2 days)
+8. Bonus: Google Maps integration(2 days)
+9. Bonus: Search(2 days)
