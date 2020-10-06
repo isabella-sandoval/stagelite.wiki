@@ -3,4 +3,4 @@ Welcome to the stagelite wiki!
 
 * [Live Demo](github.isabella-sandoval/stagelite)
 * [Database Schema](https://github.com/isabella-sandoval/stagelite/wiki/Schema)
-* [MVP List](...)
+* [MVP List](https://github.com/isabella-sandoval/stagelite/wiki/MVP-List)
