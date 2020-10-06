@@ -1,11 +1,12 @@
-> * User Auth
-> * Heroku
-> * Production README
-> * Events
-> * Registration / Tickets
-> * Genres
-> * Bookmark events?
+`<ul>`
+User Auth
+Heroku
+Production README
+Events
+Registration / Tickets
+Genres
+Bookmark events?
 
-> * Bonus: Google Maps integration
-> * Bonus: Search
-
+Bonus: Google Maps integration
+Bonus: Search
+`</ul>`
