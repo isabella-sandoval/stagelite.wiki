@@ -11,14 +11,16 @@ Stagelite is a ticketing platform for events that allows it's users to create an
 
 3. Production README(1 day)
 4. Events(2 days)
-* user can create, update and delete events
+* user can create, view, update and delete events
 
 5. Registration / Tickets(2 days)
 *user can buy tickets and register for events
+*user can view events that they have registered for
 6. Genres(2 days)
-* user can search events by genre
+* user can search and view events by genre
 7. Bookmark events(1 day)
-*user can bookmark events 
+*user can bookmark events
+*user can view bookmarked events 
 
 8. Bonus: Google Maps integration(2 days)
 9. Bonus: Search(2 days)
