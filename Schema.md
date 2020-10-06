@@ -17,8 +17,8 @@
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| date            | string    | not null, indexed, unique |
-| time            | time      | not null                  |
+| date            | date      | not null, indexed, unique |
+| time            | datetime  | not null                  |
 | title           | string    | not null                  |
 | venue           | string    | not null                  |
 | address         | string    | not null                  |
