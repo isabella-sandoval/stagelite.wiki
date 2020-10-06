@@ -1,3 +1,4 @@
 Welcome to the stagelite wiki!
 
-<href= "#">Live Demo</href>
+
+[Live Demo](github.isabella-sandoval/stagelite)
