@@ -27,3 +27,15 @@
 | age_restriction | boolean   | not null                  |
 | ticket_link     | string    | not null                  |
 | category        | string    | not null                  |
+
+
+## Ticket - joins table
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| date        | date      | not null, indexed, unique      |
+| venue       | string    | not null                       |
+| user_id     | string    | not null, indexed, foreign_key |
+| event_id    | string    | not null, indexed, foreign_key |
+| quantity    | integer   | not null                       |
