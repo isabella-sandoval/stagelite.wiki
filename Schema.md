@@ -9,3 +9,21 @@
 | password_diges | string    | not null                  |
 | session_token  | string    | not null, indexed, unique |
 | city           | string    | not null                  |
+
+
+
+## Event
+
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| date            | string    | not null, indexed, unique |
+| time            | time      | not null                  |
+| title           | string    | not null                  |
+| venue           | string    | not null                  |
+| address         | string    | not null                  |
+| capacity        | integer   | not null                  |
+| price           | integer   | not null                  |
+| age_restriction | boolean   | not null                  |
+| ticket_link     | string    | not null                  |
+| category        | string    | not null                  |
