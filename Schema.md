@@ -12,7 +12,7 @@
 
 ## event
 
-|   column name   | data type | details                   |
+|**column name**  | **data type** | **details**           |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | date            | date      | not null, indexed, unique |
@@ -27,7 +27,7 @@
 
 ## genre
 
-| column name | data type | details               |
+|**column name**| **data type** | **details**     |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | genre       | text      | not null              |
@@ -35,7 +35,7 @@
 ## event_genre 
 * joins genre and event
 
-|column name  | data type | details**             |
+|**column name**| **data type** | **details**     |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | genre_id    | integer   | not null, foreign key |
@@ -45,7 +45,7 @@
 ## ticket 
 * joins user & ticket
 
-|**column name| data type | details**                      |
+|**column name**  | **data type** | **details**           |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | date        | date      | not null                       |
