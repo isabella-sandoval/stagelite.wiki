@@ -34,13 +34,6 @@
             }
         },
 
-        event_genre: {
-            1: {
-                id: 1
-                genre_id: 1
-                event_id: 1
-            }
-        },
 
         tickets: {
             2: {
