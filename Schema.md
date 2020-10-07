@@ -48,7 +48,6 @@
 |**column name**  | **data type** | **details**           |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| date        | date      | not null                       |
 | user_id     | string    | not null, indexed, foreign_key |
 | event_id    | string    | not null, indexed, foreign_key |
 | quantity    | integer   | not null                       |
