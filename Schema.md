@@ -25,7 +25,8 @@
 | age_restriction | boolean   | not null                  |
 | ticket_link     | string    | not null                  |
 | genre_id        | integer   | not null, foreign key     |
-
+| quantity        | integer   | not null                  |
+| at_capacity     | boolean   | not null                  |
 
 ## genre
 
@@ -43,6 +44,6 @@
 | id          | integer   | not null, primary key          |
 | user_id     | string    | not null, indexed, foreign_key |
 | event_id    | string    | not null, indexed, foreign_key |
-| quantity    | integer   | not null                       |
+
 
 
