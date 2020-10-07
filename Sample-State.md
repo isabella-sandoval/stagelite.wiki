@@ -5,7 +5,7 @@
         users: {
             1: {
                 id: 1,
-                email: 'email@aa.com',
+                email: 'email@aa.com'
                 first_name: 'James'
                 last_name: 'Brown'
                 city: 'Barnwell'
