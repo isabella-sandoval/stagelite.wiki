@@ -10,8 +10,9 @@ Stagelite is a ticketing platform for events that allows it's users to create an
 * demo login to test out site
 
 3. Production README(1 day)
-4. Events(2 days)
+4. Event and tickets(2 days)
 * user can create, view, update and delete events
+* user can create, view, update and delete tickets
 
 5. Registration / Tickets(2 days)
 * user can buy tickets and register for events
