@@ -42,7 +42,7 @@
                 event_id: 3
                 quantity: 1
             }
-        }
+        },
     
         session: {
             currentUser: 1
