@@ -5,5 +5,5 @@ Welcome to the stagelite wiki!
 * [Database Schema](https://github.com/isabella-sandoval/stagelite/wiki/Schema)
 * [MVP List](https://github.com/isabella-sandoval/stagelite/wiki/MVP-List)
 * [Sample State](https://github.com/isabella-sandoval/stagelite/wiki/Sample-State)
-* [Frontend Routes](blank)
+* [Frontend Routes](https://github.com/isabella-sandoval/stagelite/wiki/Frontend-Routes)
 * [Backend Routes](blank)
