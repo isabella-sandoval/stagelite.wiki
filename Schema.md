@@ -44,6 +44,6 @@
 | id          | integer   | not null, primary key          |
 | user_id     | string    | not null, indexed, foreign_key |
 | event_id    | string    | not null, indexed, foreign_key |
-
+| quantity    | integer   | -                              |
 
 
