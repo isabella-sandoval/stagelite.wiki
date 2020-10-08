@@ -7,7 +7,7 @@
 * DELETE `/api/session` - end session, logout
 
 ## user
-* GET `/api/users` - gets current user profile
+* GET `/api/users/:id` - gets current user profile
 * POST `/api/user` - sign up user
 
 ## events
