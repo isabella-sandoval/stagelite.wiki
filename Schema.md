@@ -27,6 +27,8 @@
 | genre_id        | integer   | not null, foreign key     |
 | quantity        | integer   | not null                  |
 | at_capacity     | boolean   | not null                  |
+| latitude        | float     | not null                  |
+| longitude       | float     | not null                  |
 
 ## genre
 
