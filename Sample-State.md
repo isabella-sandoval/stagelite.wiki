@@ -42,6 +42,7 @@
                 id: 2
                 user_id: 1
                 event_id: 3
+                quantity: 2
             }
         },
     
