@@ -18,11 +18,15 @@
                 date: '31 October, 2020'
                 time: '9:00PM'
                 title: 'Spooky Night'
+                organize_id: 1
                 venue: 'Circle Theatre'
                 address: '325 Academy St, Barnwell, SC 29812'
+                latitude: 
+                longitude:
                 capacity: 400
                 price: 25
                 age_restriction: true
+                genre_id: 13
                 ticket_link: 'http://www.jamesbrown.com/shows'
                 quantity: 4
                 at_capacity: false 
